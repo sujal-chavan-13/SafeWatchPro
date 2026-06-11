@@ -1,0 +1,28 @@
+# Environments
+.env
+.venv/
+env/
+venv/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDEs
+.idea/
+.vscode/
+
+# Weights and large files
+*.pt
+*.pth
+
+# Media and Uploads
+*.mp4
+*.jpg
+*.jpeg
+*.png
+static/detectprof/
+static/weaponprof/
+static/violenceprof/
